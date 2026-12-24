@@ -1,0 +1,27 @@
+
+@import "tailwindcss";
+
+/* Brand palette: change these to rebrand the whole app */
+@theme {
+    --color-accent: #FFCE04;
+    --color-one: #562DC0; 
+    --color-two: #43209E; 
+    --color-three: #4B25AD; 
+    --color-four: #EEEAF9;
+    --color-five: #D01025;
+    --color-six: #4CAF50;
+    --color-seven: #F7F5FD;
+    --color-eight: #C0ABD533;
+    --color-nine: #4B4B59;
+    --color-ten: #707070;
+    --color-elven: #7553D1;
+    --color-twelve: #414141;
+    --color-thirteen: #484848;
+    --color-landone: #562DC0;
+    --color-landtwo:rgba(79, 79, 79, 1);
+    --color-landthree: #FFCE04;
+    --color-landfour: #43209E;
+    --color-landfive:rgba(255, 250, 230, 1);
+    --color-landsix:rgba(52, 52, 52, 1);
+    --color-landseven:rgba(72, 72, 72, 1);
+    }
